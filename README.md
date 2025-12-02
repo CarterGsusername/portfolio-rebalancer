@@ -6,6 +6,6 @@ The default allocation ratio is 50/20/20/10 but thats easily updated. If you nee
 
 # How to Run
 1. Install Python 3
-2. Download `rebalance.py`
+2. Download `RebalancingFinished.py`
 3. Run:
-   python rebalance.py
+   python RebalancingFinished.py
